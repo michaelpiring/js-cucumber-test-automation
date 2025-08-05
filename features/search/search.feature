@@ -1,6 +1,6 @@
 Feature: Search functionality
 
-@smoke @main
+@smoke
 Scenario: Search on the homepage
   Given I am on the homepage
   When I search for "Panda"
